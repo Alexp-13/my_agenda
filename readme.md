@@ -1,5 +1,7 @@
 SAE1.01 - Implémentation d’un besoin client Perez Alexandre
 
+Application console en C++ permettant de gérer un agenda : création, affichage, suppression et sauvegarde d’événements.
+Ce programme a été réalisé en 1e année de BUT Informatique dans le cadre de la SAÉ S1.01.
 
 # My Agenda
 
