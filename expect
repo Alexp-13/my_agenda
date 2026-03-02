@@ -1,0 +1,296 @@
+#!/usr/bin/expect -f
+set timeout 5
+
+spawn ./my_agenda
+
+expect "Entrez le nom de l'agenda à ouvrir (sans l'extention .txt). S'il n'existe pas sur le répertoire courant, un nouvel agenda sera créer."
+send -- "agenda1\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "1\n"
+
+expect "Entrez un titre."
+send -- "Agenda multiple\n"
+
+expect "Entrez une description."
+send -- "Une description\n"
+send -- "       \n"
+send -- "longue\n"
+send -- ".\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "3\n"
+
+expect "Entrez un titre."
+send -- "Mariage de Tonton Robert\n"
+
+expect "Entrez une description"
+send -- "Un mariage\n"
+send -- "     \n"
+send -- "Sur deux lignes\n"
+send -- ".\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "11\n"
+
+expect "Annee"
+send "2019\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "02\n"
+
+expect "Annee"
+send "2020\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "12\n"
+
+expect "Annee"
+send "2019\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "2\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "3\n"
+
+expect "Entrez un titre."
+send -- "Mariage de Tonton Robert\n"
+
+expect "Entrez une description"
+send -- "Un mariage\n"
+send -- "     \n"
+send -- "Sur deux lignes\n"
+send -- ".\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "11\n"
+
+expect "Annee"
+send "2019\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "12\n"
+
+expect "Annee"
+send "2019\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "3\n"
+
+expect "Entrez un titre."
+send -- "Divorce de Tonton Robert\n"
+
+expect "Entrez une description"
+send -- "Un divorce complexe\n"
+send -- "     \n"
+send -- "Sur deux lignes\n"
+send -- ".\n" 
+
+expect "Jour :"
+send -- "31\n"
+
+expect "Mois :"
+send -- "12\n"
+
+expect "Annee"
+send "2020\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "Jour :"
+send -- "01\n"
+
+expect "Mois :"
+send -- "01\n"
+
+expect "Annee"
+send "2021\n"
+
+expect "Heure"
+send -- "13\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "2\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "5\n"
+
+expect "presser entrer pour retourner au menu"
+send "\n"
+
+expect "presser entrer pour retourner au menu"
+send "4\n"
+
+expect "Saisissez le titre de l'événement à supprimer :"
+send -- "Divorce de Tonton Robert\n"
+
+expect "Parmis les propositions ci dessus, entrez l'Id de l'evenement a supprimer."
+send -- "4\n"
+
+expect "(O/n)."
+send -- "O\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "4\n"
+
+expect "Saisissez le titre de l'événement à supprimer :"
+send -- "Mariage de Tonton Robert\n"
+
+expect "Parmis les propositions ci dessus, entrez l'Id de l'evenement a supprimer."
+send -- "2\n"
+
+expect "(O/n)."
+send -- "O\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "2\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "6\n"
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "7\n"
+
+expect "Voulez-vous enregistrer les changements avant de quitter ? (Oui/Non/Annuler) :"
+send -- "Oui\n"
+
+spawn ./my_agenda
+
+expect "Entrez le nom de l'agenda à ouvrir (sans l'extention .txt). S'il n'existe pas sur le répertoire courant, un nouvel agenda sera créer."
+send -- "Agenda multiple\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "3\n"
+
+expect "Entrez un titre."
+send -- "Lune de miel de Tonton Robert\n"
+
+expect "Entrez une description"
+send -- "Un voyage \n"
+send -- "     \n"
+send -- "Sur deux lignes\n"
+send -- ".\n" 
+
+expect "Jour :"
+send -- "30\n"
+
+expect "Mois :"
+send -- "11\n"
+
+expect "Annee"
+send "2019\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "Jour :"
+send -- "10\n"
+
+expect "Mois :"
+send -- "02\n"
+
+expect "Annee"
+send "2020\n"
+
+expect "Heure"
+send -- "12\n"
+
+expect "Minutes"
+send -- "45\n" 
+
+expect "presser entrer pour retourner au menu"
+send -- "\n"
+
+expect "Veuillez selectionner une option (1-7) :"
+send -- "7\n"
+
+expect "Voulez-vous enregistrer les changements avant de quitter ? (Oui/Non/Annuler) :"
+send -- "Non\n"
+
+expect eof
